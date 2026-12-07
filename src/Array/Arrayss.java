@@ -36,6 +36,17 @@ public class Arrayss {
             a[index]=0;
     }
 
+    public void shift_left_array(int a[],int index){
+        if(index<0 || index>=a.length){
+            System.out.println("Index not found");
+        return;}
+        for(int i=index ;i<a.length-1;i++){
+            a[i]=a[i+1];
+        }
+        a[a.length-1]=Integer.MIN_VALUE;
+
+    }
+
     public int LinearSearch(int []a ,int svalue){
         for(int i=0; i<a.length;i++) {
             if(svalue==a[i])
@@ -44,10 +55,27 @@ public class Arrayss {
        return -1;
     }
 
+    public int binarySearch(int []a, int findex, int lindex,int svalue){
+        while (findex<=lindex) {
+            int mid = (findex + lindex) / 2;  //4
+            if (svalue == a[mid])
+                return mid;
+            if (svalue > a[mid])
+                findex = mid + 1;  //3
+            if (svalue < a[mid])
+                lindex = mid - 1;
+        }
+        return -1;
+
+    }
+
+
+
+    }
 
 
 
 
 
 
-}
+
