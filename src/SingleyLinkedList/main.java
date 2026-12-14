@@ -7,7 +7,8 @@ public class main {
         slist.addFirst(20);
         slist.addFirst(30);
         slist.addFirst(40);
-        System.out.println(slist.getFirst());
-        System.out.println(slist.getLast());
+        slist.addFirst(60);
+        slist.addLast(80);
+        slist.display();
     }
 }
